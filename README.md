@@ -134,6 +134,20 @@ The exact installation commands and configuration details will be added after fi
 - Validation on actual industrial equipment.
 - Expansion to multiple-machine monitoring.
 
+## Project Gallery
+
+### Hardware Setup
+![Hardware Setup](Images/hardware_setup.jpg)
+
+### Live Monitoring Dashboard
+![Streamlit Dashboard](Images/dashboard.png)
+
+### Alert Demonstration
+![Alert Demonstration](Images/alert_demo.jpg)
+
+### Final Prototype
+![Final Prototype](Images/final_prototype.jpg)
+
 ## Academic Project
 
 **Project Title:** AI-Based Predictive Maintenance System for Industrial Machines
