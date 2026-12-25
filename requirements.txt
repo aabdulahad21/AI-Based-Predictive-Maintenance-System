@@ -1,0 +1,8 @@
+```text
+streamlit
+pyserial
+joblib
+pandas
+scikit-learn
+matplotlib
+```
