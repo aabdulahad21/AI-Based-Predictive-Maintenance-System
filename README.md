@@ -137,16 +137,16 @@ The exact installation commands and configuration details will be added after fi
 ## Project Gallery
 
 ### Hardware Setup
-![Hardware Setup](Images/hardware_setup.jpg)
+![Hardware Setup](Images/hardware_setup.jpeg)
 
 ### Live Monitoring Dashboard
 ![Streamlit Dashboard](Images/dashboard.png)
 
 ### Alert Demonstration
-![Alert Demonstration](Images/alert_demo.jpg)
+![Alert Demonstration](Images/alert_demo.jpeg)
 
 ### Final Prototype
-![Final Prototype](Images/final_prototype.jpg)
+![Final Prototype](Images/final_prototype.jpeg)
 
 ## Academic Project
 
