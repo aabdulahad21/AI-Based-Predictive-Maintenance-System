@@ -72,6 +72,8 @@ The dataset contains 7,191 labelled samples.
 | Movement | 1,329 |
 | **Total** | **7,191** |
 
+The dataset used for training is available in the Dataset/ directory of this repository.
+
 ## Model Performance
 
 The Random Forest model achieved **99.93% accuracy** on the held-out test dataset.
