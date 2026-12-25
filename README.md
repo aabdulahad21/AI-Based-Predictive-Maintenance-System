@@ -103,6 +103,15 @@ AI-Based-Predictive-Maintenance-System/
 │   ├── train_model.py
 │   └── predictive_maintenance_model.pkl
 │
+├── Dataset/
+│   └── sensor_data.csv
+│
+├── Images/
+│   ├── hardware_setup.jpeg
+│   ├── dashboard.png
+│   ├── alert_demo.jpeg
+│   └── final_prototype.jpeg
+│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -113,7 +122,7 @@ AI-Based-Predictive-Maintenance-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/aabdulahad21/AI-Based-Predictive-Maintenance-System.git
 cd AI-Based-Predictive-Maintenance-System
 ```
 
