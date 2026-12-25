@@ -110,14 +110,50 @@ AI-Based-Predictive-Maintenance-System/
 
 ## Running the Project
 
-1. Upload the ESP32 firmware from the Arduino folder using Arduino IDE.
-2. Install the required Python libraries.
-3. Connect the ESP32 to the computer through USB.
-4. Configure the appropriate serial port in the Python scripts.
-5. Run the live prediction script.
-6. Start the Streamlit dashboard.
+### 1. Clone the Repository
 
-The exact installation commands and configuration details will be added after finalising the project dependencies.
+```bash
+git clone <your-repository-url>
+cd AI-Based-Predictive-Maintenance-System
+```
+
+### 2. Create and Activate a Virtual Environment
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Upload ESP32 Firmware
+
+- Open `Arduino/Predictive_Maintenance_ML_Integration.ino` in Arduino IDE.
+- Select the appropriate ESP32 board and COM port.
+- Upload the firmware to the ESP32.
+
+### 5. Configure Serial Communication
+
+- Connect the ESP32 to the computer using a USB cable.
+- Check the assigned COM port in Device Manager.
+- Update the serial port setting in `Python/dashboard.py` if required.
+- Close Arduino Serial Monitor before starting the dashboard.
+
+### 6. Start the Dashboard
+
+Run the following command from the repository's root directory:
+
+```bash
+python -m streamlit run Python/dashboard.py
+```
+
+Open the dashboard in the browser, click **Connect ESP32**, and verify that live sensor readings and predictions are displayed.
+
+The trained machine learning model is included in the `Python/` directory, so model training is not required to run the existing system.
 
 ## Limitations
 
